@@ -23,7 +23,7 @@
 ### 1.1 合成流程（Synthesis Pipeline）
 
 ```mermaid
-flowchart TD
+src/flowchart TD
 
     A["瑕疵圖片<br/>NG Image"]
     B["正常圖片<br/>OK Image"]
@@ -106,19 +106,19 @@ flowchart TD
 
 **正常影像**
 
-![正常產品](./flow/ok.png)
+![正常產品](./src/flow/ok.png)
 
 **有效區域**
 
-![白色可貼附區域](./flow/mask.png)
+![白色可貼附區域](./src/flow/mask.png)
 
 **合成影像**
 
-![合成瑕疵](./flow/result.jpeg)
+![合成瑕疵](./src/flow/result.jpeg)
 
 **標註預覽**
 
-![紅框標示瑕疵位置](./flow/result.jpg)
+![紅框標示瑕疵位置](./src/flow/result.jpg)
 
 下圖展示六組不同產品方向與瑕疵位置的合成結果，每組由左至右為訓練影像、框選預覽及 YOLO 標註檔。
 
