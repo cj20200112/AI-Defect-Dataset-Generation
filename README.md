@@ -176,4 +176,4 @@ flowchart TD
 
 示範影像取自 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) 的 Hazelnut 類別，透過 [Voxel51 資料集鏡像](https://huggingface.co/datasets/Voxel51/mvtec-ad) 取得。原始資料由 MVTec Software GmbH 提供。原圖及本頁所示的擷取、旋轉、合成與標註衍生影像依 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，限非商業用途。
 
-本作品集僅展示應用流程、操作畫面與輸出成果。
+本作品集僅展示應用流程、操作畫面與輸出成果，恕不提供專案原始代碼。
