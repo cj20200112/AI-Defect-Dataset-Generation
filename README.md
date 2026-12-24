@@ -20,7 +20,7 @@
 
 因此，本系統分別從瑕疵圖片（NG Image）與正常圖片（OK Image）中擷取瑕疵素材及產品有效區域遮罩。透過隨機幾何變換、輪廓變形及遮罩運算，將瑕疵合成至正常產品的有效區域內，並依據最終可見的瑕疵範圍自動計算標註座標。
 
-### 1.1 合成流程與技術應用（Synthesis Pipeline）
+### 1.1 合成流程與技術應用（Synthesis Pipeline & Technical Overview）
 
 ```mermaid
 flowchart TD
@@ -65,6 +65,7 @@ flowchart TD
 | Image Processing | OpenCV、幾何變換、遮罩與影像合成 |
 | Deep Learning | AI 分割模型推論 |
 | Dataset Engineering | 瑕疵生成、資料增強、YOLO 標註 |
+
 
 ### 1.2 AI 影像分割
 
