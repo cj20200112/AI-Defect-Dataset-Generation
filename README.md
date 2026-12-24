@@ -25,9 +25,9 @@
 
 | 技術線 | 對應專案內容 |
 |---|---|
-| Computer Vision | SAM 影像分割、瑕疵輪廓擷取 |
+| Computer Vision | 影像分割、物件輪廓擷取、瑕疵區域辨識 |
 | Image Processing | OpenCV、幾何變換、遮罩與影像合成 |
-| Deep Learning | AI 分割模型推論 |
+| Deep Learning | 深度學習模型推論 |
 | Dataset Engineering | 瑕疵生成、資料增強、YOLO 標註 |
 
 <br/>
