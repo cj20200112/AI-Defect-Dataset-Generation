@@ -68,9 +68,6 @@ flowchart TD
     class K,L,M output
 ```
 
-
-
-
 ### 1.2 AI 影像分割
 
 **載入原圖**
